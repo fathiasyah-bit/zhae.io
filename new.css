@@ -1,0 +1,121 @@
+.data-dari-beberapa-orang {
+justify-content: center;
+align-items: center;
+display: flex;
+width: 32%;
+height: max-content;
+text-align: center;
+background-color: black;
+margin: 0 auto;
+padding: 12px;
+border-width: 10px;
+}
+
+.contoh-dari-beberapa-influencer{
+    text-align: center;
+    height: auto;
+    max-width: none;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: black;
+    
+}
+
+.button{
+     display:block;
+  padding: 14px 28px;
+  list-style-type: none;
+  background: rgba(244, 198, 113, 0.658);
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600px;
+  border-radius: 8px;
+  transition: 0.5s;
+}
+
+.button:hover{
+    background-color: bisque;
+    transform: translate(-3px);
+}
+
+
+a:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds a soft shadow on hover */
+}
+
+.wrapper{
+    
+    display: inline-block;
+    justify-content: center;
+    color: black;
+    text-align: center  ;
+    font-size: large;
+    background-color: FCE6B7;
+    font-family: Arial, Helvetica, sans-serif;
+
+    
+}
+
+.gdp{
+    height: 10px;
+    display: contents;
+}
+
+head{
+    background-color: palevioletred;
+}
+
+.btn{
+    padding: 10px 20px;
+    background-color: azure;
+    color: white;
+    border: none;
+    border-radius:  6px;
+    cursor: pointer;
+    font-size: 14px;
+
+}
+
+.btn:hover{
+    background-color: blueviolet;
+}
+
+
+.li-navbar{
+    list-style-type: none;
+    background-color: green;
+    display: flex;
+   margin: 8px;
+   padding: 8px;
+    color: black;
+   cursor: pointer;
+    border: 4px black solid;
+   justify-content: center;
+   align-items: center;
+    border-radius: 14px;
+    font-family: 'Playfair Display', serif;
+display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #333;
+  background-color: #f0f0f0;
+  border-radius: 15px;
+  transition: box-shadow 0.3s ease; /* Smooth transition for the shadow */
+
+}
+.li-navbar:hover{
+    box-shadow: 0 6px 16px rgba(255, 255, 255, 0.2); /* Adds a soft shadow on hover */
+   color: #333;
+}
+
+.header-navbar{
+    
+}
+
+.ul-navbar{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
